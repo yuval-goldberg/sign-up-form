@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js"></script>
+</head>
+
+<body>
+    <div class="content">
+        <div class="left">
+        </div>
+        <div class="right">
+            <h1>Create your account!</h1>
+            <form method="POST">
+                <div>
+                    <label for="first_name">First Name</label>
+                    <input type="text" minlength="2" name="first_name" id="first_name">
+                    <label for="last_name">Last Name</label>
+                    <input type="text" minlength="2" name="last_name" id="last_name">
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="text" minlength="2" name="email" id="email" placeholder="example@example.com">
+                    <label for="phone_number">Phone Number</label>
+                    <input type="text" minlength="2" name="phone_number" id="phone_number">
+                </div>
+                <div>
+                    <label for="birthdate">Birth Date</label>
+                    <input type="date" name="birthdate" min="2012-01-01">
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <input type="password" minlength="2" name="password" id="password">
+                    <label for="confirm_password">Confirm Password</label>
+                    <input type="password" minlength="2" name="confirm_password" id="confirm_password">
+                </div>
+                <button type="button">Sign Up!</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
