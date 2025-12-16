@@ -1,0 +1,92 @@
+:root {
+    --left-section-size: calc(100vw / 5);
+    --right-section-size: calc(100vw / 5 * 4);
+    --right-section-margin: 40px
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+}
+
+.left-section {
+    background-color: antiquewhite;
+    width: var(--left-section-size);
+    height: 100vh;
+}
+
+/* border checking and debugging */
+.left-section *,
+.right-section * {
+    /* border: 2px solid red; */
+}
+
+.title-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.title-div>h1 {
+    text-align: center;
+    padding: 25px;
+    background-color: #00000050;
+    flex: 1;
+    margin-bottom: 250px;
+}
+
+.right-section {
+    width: var(--right-section-size);
+}
+
+.right-section>div {
+    height: calc(100vh / 3);
+}
+
+#signup-form>div {
+    display: flex;
+    flex-direction: column;
+    margin-right: 24px;
+}
+
+#signup-form {
+    display: flex;
+}
+
+.upper {
+    padding: var(--right-section-margin);
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.middle {
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer {
+    margin-left: var(--right-section-margin)
+}
+
+.middle>* {
+    margin-left: var(--right-section-margin)
+}
+
+
+
+#submit-button {
+    margin-top: 20px;
+    padding: 15px;
+}
+
+#submit-button:hover {}
